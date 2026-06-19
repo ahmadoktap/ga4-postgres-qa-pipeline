@@ -25,5 +25,3 @@ Inspired by real-world impacts: Reviewed requirements for discrepancies, queried
 
 ## Extending for Looker Studio
 - Add test: Query DB → Export to CSV → Assert against dashboard metrics (e.g., session counts).
-
-## Run Results (Sample)
